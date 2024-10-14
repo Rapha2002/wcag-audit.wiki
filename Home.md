@@ -1,11 +1,18 @@
 <img width="1679" alt="Scherm­afbeelding 2024-10-14 om 11 06 15" src="https://github.com/user-attachments/assets/432d2506-b42e-4ad9-981a-d50b1ca7a1c8">
 
+
 Background en foreground kleuren hebben geen goede contrast ratio.
 Oplossing: kleuren met meer contrast kiezen
 
 Heading elementen staan niet in een opeenvolgende volgorde.
 H2 gebruiken in plaats van H3 bij de kopjes
 
+**Keyboard**
 Tabben door de pagina werkt zonder problemen.
 
 Tabindex is alleen van toepassing op een linkje (interactief) dus vertraagt het gebruik voor keyboard gebruikers niet.
+
+**Reader**
+
+Alle images hebben een alt.
+
