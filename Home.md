@@ -7,7 +7,11 @@ Oplossing: kleuren met meer contrast kiezen
 Heading elementen staan niet in een opeenvolgende volgorde.
 H2 gebruiken in plaats van H3 bij de kopjes
 
+***
+
 **Keyboard**
+
+
 Tabben door de pagina werkt zonder problemen.
 
 Tabindex is alleen van toepassing op een linkje (interactief) dus vertraagt het gebruik voor keyboard gebruikers niet.
@@ -16,3 +20,4 @@ Tabindex is alleen van toepassing op een linkje (interactief) dus vertraagt het 
 
 Alle images hebben een alt.
 
+Bij een dia slide met afbeeldingen is een aria-label gebruikt om naar een volgende dia te gaan.
