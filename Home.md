@@ -5,3 +5,7 @@ Oplossing: kleuren met meer contrast kiezen
 
 Heading elementen staan niet in een opeenvolgende volgorde.
 H2 gebruiken in plaats van H3 bij de kopjes
+
+Tabben door de pagina werkt zonder problemen.
+
+Tabindex is alleen van toepassing op een linkje (interactief) dus vertraagt het gebruik voor keyboard gebruikers niet.
