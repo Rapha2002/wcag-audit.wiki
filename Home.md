@@ -18,6 +18,18 @@ Tabindex is alleen van toepassing op een linkje (interactief) dus vertraagt het 
 
 **Reader**
 
-Alle images hebben een alt.
+Niet alle images hebben een alt, maar een groot deel wel. Ze zijn soms alleen niet heel duidelijk en bevatten meestal maar één woord.
 
 Bij een dia slide met afbeeldingen is een aria-label gebruikt om naar een volgende dia te gaan.
+
+Met een reader wordt alles in goede volgorde van de DOM voorgelezen.
+
+**Interactive elements**
+
+Interactieve elementen zoals links, knoppen, navigatie en het vergroten van foto's worden voorgelezen. Links naar pinterest niet.
+Interactieve elementen hebben geen hover state.
+
+**Headings and landmarks**
+Heading elementen staan niet in een opeenvolgende volgorde.
+
+Er worden geen landmarks gebruikt op de site.
